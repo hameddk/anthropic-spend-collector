@@ -1,0 +1,46 @@
+{
+  "data": [
+    {
+      "starting_at": "2026-04-01T00:00:00.000Z",
+      "ending_at": "2026-04-02T00:00:00.000Z",
+      "results": [
+        {
+          "workspace_id": "wrkspc_alpha",
+          "model": "claude-sonnet-4.5",
+          "uncached_input_tokens": 100000,
+          "cache_read_input_tokens": 25000,
+          "cache_creation": { "ephemeral_5m_input_tokens": 5000, "ephemeral_1h_input_tokens": 0 },
+          "output_tokens": 40000
+        },
+        {
+          "workspace_id": "wrkspc_alpha",
+          "model": "claude-haiku-4.5",
+          "uncached_input_tokens": 50000,
+          "cache_read_input_tokens": 0,
+          "cache_creation": { "ephemeral_5m_input_tokens": 0, "ephemeral_1h_input_tokens": 0 },
+          "output_tokens": 10000
+        }
+      ]
+    },
+    {
+      "starting_at": "2026-04-02T00:00:00.000Z",
+      "ending_at": "2026-04-03T00:00:00.000Z",
+      "results": [
+        {
+          "workspace_id": "wrkspc_alpha",
+          "model": "claude-sonnet-4.5",
+          "uncached_input_tokens": 200000,
+          "cache_read_input_tokens": 50000,
+          "cache_creation": { "ephemeral_5m_input_tokens": 0, "ephemeral_1h_input_tokens": 10000 },
+          "output_tokens": 80000
+        }
+      ]
+    },
+    {
+      "starting_at": "2026-04-03T00:00:00.000Z",
+      "ending_at": "2026-04-04T00:00:00.000Z",
+      "results": []
+    }
+  ],
+  "next_page": null
+}

@@ -1,0 +1,26 @@
+{
+  "data": [
+    {
+      "starting_at": "2026-04-01T00:00:00.000Z",
+      "ending_at": "2026-04-02T00:00:00.000Z",
+      "results": [
+        { "workspace_id": "wrkspc_alpha", "amount": "12.50", "currency": "USD", "cost_type": "tokens" }
+      ]
+    },
+    {
+      "starting_at": "2026-04-02T00:00:00.000Z",
+      "ending_at": "2026-04-03T00:00:00.000Z",
+      "results": [
+        { "workspace_id": "wrkspc_alpha", "amount": "25.00", "currency": "USD", "cost_type": "tokens" }
+      ]
+    },
+    {
+      "starting_at": "2026-04-03T00:00:00.000Z",
+      "ending_at": "2026-04-04T00:00:00.000Z",
+      "results": [
+        { "workspace_id": "wrkspc_alpha", "amount": "0.75", "currency": "USD", "cost_type": "web_search" }
+      ]
+    }
+  ],
+  "next_page": null
+}
